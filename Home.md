@@ -1,1 +1,9 @@
-Welcome to the zestark-website wiki!
+# Zestark Website Wiki
+
+このWikiは、Zestark公式サイトを題材に  
+**設計をどう考え、どう構造化したか**を記録するものです。
+
+## 構成
+- 要件定義：なぜこのサイトを作ったか
+- 詳細設計：どう構造に落としたか
+- レスポンシブ：どう見せ、どう操作させるか
