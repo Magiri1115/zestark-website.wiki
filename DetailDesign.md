@@ -135,7 +135,7 @@ node_module以外のディレクトリを検索
 ```
 tree -I "node_module*"
 ```
-### DOM
+### DOM（現在大幅修正、加筆推奨）
 ```
 body
 `-header
@@ -229,16 +229,6 @@ a（続きを読む）
 ### HomeSection
 サイト全体の概要を簡潔に提示
 Services / Contact への導線を配置
-### ContactSection フォーム仕様
-1. name：text（必須）
-2. address：email（必須）
-3. subject：text
-4. message：textarea（必須）
-5. submit：POST（実装方法未定）
-## 見出し設計ルール
-h1：サイト全体で1つ（サイト名）
-h2：各セクションのタイトル
-h3：カード・機能単位の見出し
 
 ```
 ## リンク
